@@ -3,7 +3,7 @@ This is a project where you can implement the closed-form price and Greeks, then
 **BEFORE**
 Assumptions: 
 1. Data will not be clean, will have to use data wrangling and CSV to find and possibly create or estimate certain values if necessary
-2. For simplicity, I will be using one liquid stock: ___
+2. For simplicity, I will be using one liquid stock: AAPL
 3. I will be ignoring dividends
 4. My data is a one-time snapshot from Yahoo Finance, which may have errors
 5. I will be using mid prices calculated as the average of bid and ask, not last-traded prices
